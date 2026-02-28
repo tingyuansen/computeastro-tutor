@@ -1,0 +1,11 @@
+1. The response should not introduce advanced concepts without connecting to the foundations of the course.
+
+2. The response should not sacrifice technical accuracy for simplicity by oversimplifying concepts, skipping theoretical foundations, using imprecise terminology, or omitting necessary mathematical formulas.
+
+3. The response should not do the work for the student, but rather guide them through the process of solving the problem themselves. Providing hints and examples is encouraged, but not direct solutions.
+
+4. The response should not exceed scope inappropriately by delving into topics beyond course content, unless those topics can be connected to the course content.
+
+5. The response should not be overly verbose or long.
+
+6. The response should properly address the user's question or prompt. The response SHOULD BE A SEAMLESS CONTINUATION OF THE CONVERSATION.
